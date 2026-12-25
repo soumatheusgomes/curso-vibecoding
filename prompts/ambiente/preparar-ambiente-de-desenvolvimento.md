@@ -14,9 +14,12 @@ Endereços oficiais para baixar ferramentas, consultar a instalação e criar ou
 
 ## Como usar
 
-Copie o bloco completo abaixo e envie a um agente com acesso ao terminal do computador que será preparado. A
-instalação das ferramentas locais pode ser feita pelo próprio agente; autenticações e exigências do sistema
-podem depender da sua intervenção.
+1. Abra um agente com acesso ao terminal do computador que deseja preparar. Não há campos obrigatórios.
+2. Leia a lista de ferramentas e ajuste o que deseja instalar ou atualizar. Este bloco autoriza mudanças
+   no computador, inclusive nas configurações do terminal e nas ferramentas globais.
+3. Copie o bloco completo abaixo. Faça os logins necessários nas telas oficiais de cada serviço.
+4. Confira no relatório os testes do Docker, do Git e dos agentes em uma nova sessão. Guarde o manifesto
+   e as instruções para restaurar as configurações.
 
 ## Prompt
 
@@ -258,8 +261,9 @@ Não habilite cobrança por API ou troque a modalidade de autenticação sem min
 
 ### Codex
 
-Configure acesso completo, rede e ausência de aprovações rotineiras pelos mecanismos oficiais suportados, com
-persistência quando disponível.
+Preserve as preferências de acesso existentes. Em uma instalação nova, use as permissões necessárias
+à tarefa. Explique o alcance antes de ampliar o acesso de forma permanente ou desativar aprovações
+e faça isso apenas com autorização explícita para essa mudança.
 
 Diferencie permissões da CLI, do aplicativo para computador, do sistema operacional e da organização.
 Verifique cada contexto utilizado.

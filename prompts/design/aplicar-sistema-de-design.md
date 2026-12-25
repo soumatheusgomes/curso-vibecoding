@@ -28,8 +28,8 @@ seu projeto. A entrega inclui os componentes necessários, tokens visuais, refer
 | Página de demonstração | O prompt reaproveita uma página existente ou cria `/design-system`. Ajuste esse caminho se o projeto utilizar outra rota. |
 | Temas e componentes | Informe quais temas o projeto suporta e quais componentes são necessários. O agente também examinará a aplicação e a exportação antes de integrar. |
 
-A pasta original será removida somente após a validação da integração e a confirmação de que nenhum
-arquivo depende dela. Se alguma validação necessária estiver bloqueada, o prompt orienta a preservar a origem.
+Guarde uma cópia da exportação fora da pasta de trabalho. O agente só poderá remover a pasta de origem
+após validar a integração, confirmar que nada depende dela e verificar que existe uma cópia recuperável.
 
 ## Prompt
 
@@ -92,7 +92,9 @@ incorporados, seus estados e os temas suportados pelo projeto.
 
 ## 4. Documentação
 
-Crie ou atualize o DESIGN.md da raiz como contrato visual e fonte da verdade dos tokens.
+Verifique se o projeto já possui um contrato visual, por exemplo docs/design.md ou DESIGN.md.
+Atualize o documento existente como fonte da verdade dos tokens. Se ainda não houver um, crie
+DESIGN.md na raiz. Evite duas versões concorrentes das mesmas regras.
 
 Documente a estrutura de design-system, a localização das referências e como usar ou criar componentes.
 Nas instruções lidas pelos agentes, registre o uso da biblioteca e dos tokens.
@@ -111,8 +113,9 @@ Abra a página de demonstração, confira os temas e estados e verifique os HTML
 Corrija as falhas introduzidas.
 
 Antes de remover a origem, verifique importações, caminhos e scripts que possam apontar para ela.
-Somente após validar a integração e confirmar que nada depende da pasta original, apague
-design-system-export inteira.
+Somente após validar a integração, confirmar que nada depende da pasta original e verificar uma cópia
+recuperável de todos os arquivos fora dela, remova design-system-export. Se faltar essa cópia,
+preserve a pasta e informe o que ficou pendente.
 
 Se houver impedimento de validação, preserve a origem e informe o bloqueio.
 

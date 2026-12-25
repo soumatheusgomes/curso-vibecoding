@@ -20,6 +20,9 @@ depois, uma por vez.
 4. Cole o bloco completo no agente, dentro da pasta da aplicação, e peça a execução.
 5. Ao terminar, confira o relatório, as pendências e o comando informado para iniciar a aplicação.
 
+Na [aula 3.2](../../ROTEIRO.md#aula-32), valide a base já criada. Não rode o prompt novamente para
+abrir o projeto. O deploy em produção é uma etapa separada, na aula 6.1.
+
 ## O que você precisa adaptar
 
 Preencha os campos com informações concretas. Quanto mais claro o contexto, mais adequada será a base gerada.
@@ -51,7 +54,9 @@ Respeite as autorizações já concedidas e os limites abaixo, sem ampliar o esc
 Se a skill estiver indisponível, informe o impedimento e não simule seu uso.
 
 Leia https://raw.githubusercontent.com/soumatheusgomes/vibe-coding-toolkit/main/docs/prompts/11-next-project-bootstrap.md
-e execute integralmente a seção “Prompt” no diretório atual.
+e execute o bloco da seção “Prompt” no diretório da nova aplicação, respeitando o escopo abaixo.
+Não execute o atalho “Shortcut” que remete ao mesmo arquivo. Se não conseguir ler a seção, informe
+o bloqueio. Se já houver uma aplicação, preserve o trabalho e verifique o que falta sem recriar a base.
 
 PROJETO
 Nome: [NOME DA APLICAÇÃO]
@@ -61,8 +66,8 @@ Fluxos principais: [PRINCIPAIS AÇÕES PREVISTAS PARA O PRODUTO]
 Restrições: [LIMITES, PRAZOS, ORÇAMENTO E EXIGÊNCIAS DO PROJETO]
 
 ESCOPO
-Entregue somente a base técnica funcionando. Registre os fluxos em PRODUCT.md; as funcionalidades serão
-implementadas depois, uma por vez.
+Entregue somente a base técnica funcionando localmente. Registre os fluxos em PRODUCT.md.
+As funcionalidades serão implementadas depois, uma por vez. Não faça push nem deploy nesta etapa.
 
 Complemente a preparação inicial com os requisitos abaixo, que prevalecem sobre padrões conflitantes
 do roteiro referenciado:

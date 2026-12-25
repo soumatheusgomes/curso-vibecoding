@@ -1,65 +1,63 @@
-# Guia de prompts do curso
+# Método PILOTO • Vibe Coding com Matheus Gomes
 
-Prompts em português para criar e cuidar de sistemas com inteligência artificial. Este repositório acompanha o curso e reúne exemplos prontos para adaptar ao seu projeto.
+Do primeiro projeto ao deploy. Encontre a aula pelo número e abra o material na coluna **GitHub**.
 
-## Como usar
+**📋 Prompt** abre o bloco para copiar no agente. **🧭 Roteiro** abre uma atividade para acompanhar o vídeo. Os exemplos usam uma agenda de salão para mostrar como uma ideia vira uma funcionalidade testável.
 
-1. Encontre o prompt pelo tema na tabela abaixo.
-2. Abra o link e copie o bloco do prompt.
-3. Quando houver campos entre colchetes, substitua pelo contexto do seu projeto. O guia de deploy já usa padrões e descoberta automática, sem preenchimento prévio.
-4. Envie o bloco na conversa do agente, com a pasta da sua aplicação aberta. Confira em cada guia se a tarefa executa mudanças ou entrega uma revisão.
+## Como usar os prompts
 
-## Padrão de início: Brainstorming do Superpowers
+1. Abra o guia da aula e leia o que ele pode alterar. Procure a seção **Prompt** e copie o bloco inteiro pelo botão de copiar no canto do bloco.
+2. Cole na conversa do agente com a **pasta da sua aplicação** aberta. Antes de enviar, substitua os campos entre colchetes. Deixe senhas, chaves e dados reais de clientes fora da conversa.
+3. Confira o resultado na última coluna da tabela. A preparação do computador e o deploy não exigem preencher um formulário.
 
-Todos os prompts começam solicitando a skill `superpowers:brainstorming` dentro do próprio bloco para copiar.
-O agente deve ler e seguir a skill para alinhar contexto, objetivo, escopo, restrições e critérios de conclusão
-antes de executar a tarefa, respeitando as autorizações já concedidas e os limites de cada guia.
+O bloco já pede o Brainstorming do Superpowers. Não é preciso digitar `/brainstorm` antes. Em um computador novo, comece pela [preparação do ambiente](prompts/ambiente/preparar-ambiente-de-desenvolvimento.md).
 
-O comando `/brainstorm` pode aparecer como atalho no agente, conforme sua configuração. O bloco já contém
-a instrução de início; não é necessário repetir a mesma etapa manualmente.
+## 0 a 3 · Da ideia ao projeto local
 
-Superpowers precisa estar disponível no agente. O guia de preparação do ambiente explica como tratar
-uma instalação nova em que a skill ainda não esteja disponível, sem simular seu uso.
-
-## Prompts disponíveis
-
-| Tema | Prompt | Quando usar |
+| Aula | GitHub | O que conferir |
 | --- | --- | --- |
-| Preparação do ambiente | [Preparar o ambiente de desenvolvimento](prompts/ambiente/preparar-ambiente-de-desenvolvimento.md) | Instalar, configurar e validar as ferramentas da aula em um computador novo ou existente. |
-| Desenvolvimento de sistemas | [Prompt principal de desenvolvimento](prompts/desenvolvimento/prompt-principal-de-desenvolvimento.md) | Discutir um pedido, planejar, desenvolver com TDD, realizar cinco revisões e publicar na main. |
-| Desenvolvimento de sistemas | [Aula 3.1: criar a estrutura do projeto com /brainstorm](prompts/desenvolvimento/criar-estrutura-do-projeto.md) | Descrever o projeto e preparar a base técnica antes de implementar as funcionalidades. |
-| Sistemas de design | [Aula 4.3: aplicar o sistema de design no projeto](prompts/design/aplicar-sistema-de-design.md) | Adaptar uma exportação do Claude Design e integrar componentes, tokens e referências ao projeto. |
-| Publicação | [Configurar o deploy: aplicação, banco, domínio e HTTPS](prompts/deploy/configurar-e-publicar-aplicacao.md) | Configurar produção sem formulário inicial e deixar o deploy automático a cada push na main. |
+| 0.1 · Apresentação | [🧭 Escolher o projeto](ROTEIRO.md#aula-01) | Você consegue dizer quem vai usar o produto e para quê. |
+| 0.2 · Manifesto | [🧭 Definir o primeiro resultado](ROTEIRO.md#aula-02) | Uma entrega pequena e um limite claro. |
+| 1.1 · Por que Vibe Code | [🧭 Orientar a IA](ROTEIRO.md#aula-11) | Uma regra de negócio com exemplos de sucesso e de erro. |
+| 2.1 · Setup do ambiente | [📋 Preparar o computador](prompts/ambiente/preparar-ambiente-de-desenvolvimento.md) | VS Code, GitHub, agentes e Docker verificados em uma nova sessão. |
+| 3.1 · O prompt base | [📋 Criar a estrutura](prompts/desenvolvimento/criar-estrutura-do-projeto.md) | Base local, documentação e comando de inicialização. |
+| 3.2 · Projeto no ar | [🧭 Validar a base local](ROTEIRO.md#aula-32) | Aplicação, rotas e banco funcionando no computador. |
 
-## Guias práticos para projetos existentes
+## 4 · Design System e implementação
 
-Prompts completos para manter e evoluir uma aplicação. Escolha pelo problema que precisa resolver;
-cada guia explica o que adaptar e o resultado esperado.
-
-| Tema | Prompt | Quando usar |
+| Aula | GitHub | O que conferir |
 | --- | --- | --- |
-| Manutenção | [Sanear o projeto](prompts/manutencao/sanear-projeto.md) | Remover sobras comprovadas e dependências sem uso, preservando o funcionamento. |
-| Arquitetura | [Revisar arquitetura e organização](prompts/arquitetura/revisar-arquitetura.md) | Entender responsabilidades, dependências e mudanças que dificultam a manutenção. |
-| Manutenção | [Investigar e corrigir um erro](prompts/manutencao/investigar-e-corrigir-bug.md) | Reproduzir uma falha, corrigir sua causa e proteger contra regressão. |
-| Testes | [Proteger os fluxos principais](prompts/testes/proteger-fluxos-principais.md) | Criar testes confiáveis para os resultados e riscos importantes do produto. |
-| Segurança | [Revisar e corrigir a segurança](prompts/seguranca/revisar-e-corrigir-seguranca.md) | Investigar riscos e corrigir falhas confirmadas em ambiente local. |
-| Sistemas de design | [Revisar UI/UX com Agent Browser](prompts/design/revisar-interface-com-agent-browser.md) | Navegar nas jornadas reais e registrar problemas de uso, acessibilidade e responsividade. |
-| Desempenho | [Medir e corrigir lentidão](prompts/desempenho/investigar-e-corrigir-lentidao.md) | Localizar um gargalo e comparar o resultado da melhoria nas mesmas condições. |
-| Planejamento | [Avaliar evoluções técnicas](prompts/planejamento/avaliar-evolucao-tecnica.md) | Decidir se filas, cache, outro banco ou uma solução existente atendem à necessidade. |
-| Inteligência artificial | [Onde o Jev faz sentido no meu projeto?](prompts/planejamento/avaliar-adocao-do-jev.md) | Avaliar a adoção do Jev e gerar um relatório HTML com evidências e próximos passos, sem implementar. |
+| 4.1 · Claude Design | [🧭 Analisar uma referência](ROTEIRO.md#aula-41) | Cores, tipografia, espaçamentos e estados dos componentes. |
+| 4.2 · Landing page do SaaS | [🧭 Versionar a página](ROTEIRO.md#aula-42) | Uma versão identificável no GitHub e uma ação principal clara. |
+| 4.3 · Aplicação do Design System | [📋 Integrar a exportação](prompts/design/aplicar-sistema-de-design.md) | Componentes reutilizáveis e página de demonstração. |
+| 4.4 · Landing page e painel | [🧭 Montar as telas](ROTEIRO.md#aula-44) | Página pública e painel com a mesma linguagem visual. |
+| 4.5 · Backend com Superpowers | [🧭 Planejar um fluxo](ROTEIRO.md#aula-45) | Uma regra validada pelo servidor e coberta por teste. |
+| 4.6 · Primeiros testes | [🧭 Testar uma entrega](ROTEIRO.md#aula-46) | Evidência do que funcionou antes do próximo pedido. |
 
-Arquitetura, UI/UX, evolução técnica e adoção do Jev entregam revisões e recomendações para a próxima decisão.
-Os demais guias executam a tarefa descrita, respeitando os limites e as verificações de cada prompt.
+## 5 e 6 · Desenvolvimento e deploy
 
-## Dicas
-
-| Tema | Prompt | Quando usar |
+| Aula | GitHub | O que conferir |
 | --- | --- | --- |
-| Créditos e benefícios | [Buscar créditos de IA e benefícios para startups](prompts/dicas/buscar-creditos-de-ia.md) | Encontrar programas elegíveis, realizar inscrições e criar uma rotina de acompanhamento quando disponível. |
-| Investimento em startups | [Preparar candidatura ao Startup Qatar Investment Program](prompts/dicas/candidatar-startup-qatar.md) | Conversar sobre a empresa ou ideia, preparar os documentos e preencher a inscrição com assistência no navegador. |
+| 5.1 · Desenvolva qualquer feature | [📋 Prompt principal de desenvolvimento](prompts/desenvolvimento/prompt-principal-de-desenvolvimento.md) | Uma funcionalidade por vez, testes, cinco revisões e publicação na `main` após aprovação do escopo. |
+| 5.2 · Projeto limpo | [📋 Sanear o projeto](prompts/manutencao/sanear-projeto.md) | Lista de remoções justificadas e testes de funcionamento. |
+| 5.3 · Arquitetura | [📋 Revisar a organização](prompts/arquitetura/revisar-arquitetura.md) | Diagnóstico e plano de refatoração, sem alterar o código. |
+| 5.4 · Agente de UI/UX | [📋 Revisar a interface com Agent Browser](prompts/design/revisar-interface-com-agent-browser.md) | Evidências e prioridades de uso, acessibilidade e responsividade. |
+| 6.1 · Sistema em produção | [📋 Configurar e publicar a aplicação](prompts/deploy/configurar-e-publicar-aplicacao.md) | URL pública, banco, HTTPS e deploy automático a cada push na `main`. |
 
-## Organização
+## 7 · Manutenção infinita
 
-Os prompts ficam na pasta `prompts`, separados por tema. Cada arquivo traz um título, uma orientação de uso e um bloco para copiar.
+| Aula | GitHub | O que conferir |
+| --- | --- | --- |
+| 7.1 · Bugs | [📋 Investigar e corrigir um erro](prompts/manutencao/investigar-e-corrigir-bug.md) | Reprodução do erro, causa e teste que protege a correção. |
+| 7.2 · Segurança | [📋 Revisar e corrigir a segurança](prompts/seguranca/revisar-e-corrigir-seguranca.md) | Permissões verificadas localmente com dados fictícios e pendências documentadas. |
+| 7.3 · Performance e escala | [📋 Medir e corrigir lentidão](prompts/desempenho/investigar-e-corrigir-lentidao.md) | Comparação antes e depois com a mesma carga. |
+| 7.4 · Evolução técnica | [📋 Avaliar filas, cache e banco](prompts/planejamento/avaliar-evolucao-tecnica.md) | Recomendação com custos e critérios de decisão, sem instalar ou migrar. |
 
-Os temas incluem ambiente, desenvolvimento, sistemas de design, publicação, manutenção, arquitetura, testes, segurança, desempenho, evolução técnica, adoção de IA e dicas.
+## Materiais extras
+
+Estes guias são opcionais e podem ser usados de forma independente.
+
+- [Testes dos fluxos principais](prompts/testes/proteger-fluxos-principais.md) · Automatize um cenário que você já validou manualmente na aula 4.6.
+- [Onde o Jev faz sentido no meu projeto?](prompts/planejamento/avaliar-adocao-do-jev.md) · Compare alternativas e obtenha um relatório HTML antes de decidir sobre a adoção.
+- [Créditos de IA e benefícios para startups](prompts/dicas/buscar-creditos-de-ia.md) · Pesquise programas, confira elegibilidade e acompanhe inscrições.
+- [Candidatura ao Startup Qatar Investment Program](prompts/dicas/candidatar-startup-qatar.md) · Prepare os documentos e preencha a inscrição com assistência no navegador.
