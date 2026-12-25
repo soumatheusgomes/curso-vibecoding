@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="268" viewBox="0 0 1280 268" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Vibe Coding • Método PILOTO com Matheus Gomes</title>
+  <desc id="descricao">Do zero ao deploy em 21 aulas. O percurso vai do prompt ao projeto e à publicação.</desc>
+  <defs>
+    <linearGradient id="fundo" x2="1" y2="0.25">
+      <stop stop-color="#071127"/>
+      <stop offset=".64" stop-color="#0c1938"/>
+      <stop offset="1" stop-color="#08152e"/>
+    </linearGradient>
+    <linearGradient id="percurso">
+      <stop stop-color="#28d6ff"/>
+      <stop offset=".52" stop-color="#5f93ff"/>
+      <stop offset="1" stop-color="#57e8c6"/>
+    </linearGradient>
+    <pattern id="pontos" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.15" fill="#79c9ff" opacity=".14"/>
+    </pattern>
+    <radialGradient id="luz">
+      <stop stop-color="#106aff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#106aff" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .texto {font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif}
+      .mono {font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace}
+      @media (prefers-reduced-motion: no-preference) {
+        .cursor {animation: piscar 2.6s ease-in-out 3}
+        .fluxo {animation: fluir 5s linear 2}
+      }
+      @keyframes piscar {0%,35%,100% {opacity:1} 62%,75% {opacity:.25}}
+      @keyframes fluir {from {stroke-dashoffset:70} to {stroke-dashoffset:0}}
+    </style>
+  </defs>
+  <rect width="1280" height="268" rx="20" fill="url(#fundo)"/>
+  <rect width="1280" height="268" rx="20" fill="url(#pontos)"/>
+  <ellipse cx="936" cy="133" rx="337" ry="134" fill="url(#luz)"/>
+  <g class="texto" fill="#f4f8ff">
+    <path d="m55 48 13 11-13 11" stroke="#34d5ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <text x="85" y="69" font-size="31" font-weight="800" letter-spacing="-1">vibe</text>
+    <text class="mono" x="154" y="69" font-size="29">coding</text>
+    <path class="cursor" d="M264 70h18" stroke="#34d5ff" stroke-width="4"/>
+    <text x="49" y="152" font-size="72" font-weight="750" letter-spacing="-2.5">Método PILOTO</text>
+    <text x="54" y="212" font-size="25" fill="#c2d2ef">Do zero ao deploy com Matheus Gomes</text>
+  </g>
+  <g transform="translate(0 2)">
+    <path d="M746 107H1146" fill="none" stroke="#32496f" stroke-width="2"/>
+    <path class="fluxo" d="M746 107H1146" fill="none" stroke="url(#percurso)" stroke-dasharray="6 8" stroke-width="2.5"/>
+    <g fill="#0d2044" stroke-width="2">
+      <rect x="688" y="51" width="116" height="112" rx="28" stroke="#29d6ff"/>
+      <rect x="888" y="51" width="116" height="112" rx="28" stroke="#79a9ff"/>
+      <rect x="1088" y="51" width="116" height="112" rx="28" stroke="#56e8c6"/>
+    </g>
+    <g fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m721 89 20 18-20 18m27-1h23" stroke="#3adaff"/>
+      <g stroke="#93baff">
+        <rect x="916" y="83" width="60" height="48" rx="6"/>
+        <path d="M916 97h60m-48-7h1m9 0h1m-11 19h14m-14 11h34"/>
+      </g>
+      <g stroke="#57edcc">
+        <path d="M1130 117h-4a14 14 0 0 1-1-28 22 22 0 0 1 42 7 11 11 0 0 1-1 22h-4"/>
+        <path d="m1135 113 11-11 11 11m-11-11v32"/>
+      </g>
+    </g>
+    <g class="mono" text-anchor="middle" font-size="22" fill="#e2edff">
+      <text x="746" y="208">prompt</text>
+      <text x="946" y="208">projeto</text>
+      <text x="1146" y="208">deploy</text>
+    </g>
+  </g>
+</svg>
